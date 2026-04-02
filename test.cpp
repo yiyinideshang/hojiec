@@ -1,5 +1,3 @@
-// git config --global user.name "yiyinideshang"
-// git config --global user.email 2779271357@qq.com
 #include <stdio.h>
 #include <stdlib.h>
 #define MAXSIZE 10
